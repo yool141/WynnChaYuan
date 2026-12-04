@@ -91969,36 +91969,6 @@
    "speaker": "Axelus",
    "source": "wiki"
   },
-  "Frost Bite#000": {
-   "src": "I ignored the warning at first, since the bridge is the only path into the jungle...",
-   "dst": "最初は警告を無視しました。あの橋はジャングルへの唯一の道ですから……",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Frost Bite",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
-  "Frost Bite#001": {
-   "src": "If you want to ignore the military's warning, I suppose you might benefit from buying some our stock first. Our potions are stronger than any sold in {p}, after all!",
-   "dst": "軍の警告を無視するおつもりなら、まずは私たちの在庫を買っておくと得をするかもしれません。何しろ私たちの薬は {p} で売られているどれよりも強いのですから！",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Frost Bite",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
-  "Frost Bite#002": {
-   "src": "From the look of your equipment... I'd say you might have a better chance of making it across than us.",
-   "dst": "その装備を見るに…… あなたなら私たちより渡りきれる見込みがありそうです。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Frost Bite",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
   "Frost Bite#003": {
    "src": "Hey, Guard! Do you know anything about Electromagic? Come up and take a look at the drill, would you?",
    "dst": "よお、衛兵！電磁魔法について何か知ってるか？{c2}上がってきてドリルを見てくれないか？{/}",
@@ -103769,13 +103739,14 @@
   },
   "Jungle Fever#001": {
    "src": "Break into *cough* the emerald storage, but don't take anything... come back to me immediately after, if you make it out alive, heheh...",
-   "dst": "*ゴホッ* エメラルド倉庫に押し入れ。でも何も取るなよ… 終わったらすぐ戻ってこい。生きて出られたらな、へへ…",
+   "dst": "{c1}*ゴホッ* エメラルド倉庫に押し入れ。でも何も取るなよ… 終わったらすぐ戻ってこい。生きて出られたらな、へへ…{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "Stage 1",
    "speaker": "Worid",
-   "source": "captured"
+   "source": "captured",
+   "note": "{c1}Break into *cough* the emerald storage, but don't take anything... come back to me immediately after, if you make it out alive, heheh...{/}"
   },
   "Jungle Fever#002": {
    "src": "We'll have to change our strategy, we don't ask for permission. It's to help me after all.",
@@ -103794,7 +103765,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#004": {
@@ -103804,7 +103775,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#005": {
@@ -103814,7 +103785,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured",
    "similar": {
     "text": "It is guarded with tons of well trained Guard Golem, who can easily kill any adventurer.",
@@ -103830,7 +103801,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#007": {
@@ -103840,7 +103811,7 @@
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "",
-   "speaker": "",
+   "speaker": "Worid",
    "source": "captured"
   },
   "Jungle Fever#008": {
@@ -103865,13 +103836,14 @@
   },
   "Jungle Fever#011": {
    "src": "Do you think you could ask the Banker at {p} if he could give me, oh I don't know, [{~} Liquified Emeralds]?",
-   "dst": "{p} の銀行員に、そうだな… [{~} 液体エメラルド] ほど譲ってくれと頼んでくれないか？",
+   "dst": "{c2}{p} の銀行員{/}に、そうだな… {c2}[{~} 液体エメラルド]{/} ほど譲ってくれと{c2}頼んでくれないか{/}？",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "Stage 1",
    "speaker": "Worid",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c2}ask the Banker at {p}{/} , {c2}[{~} Liquified Emeralds]{/}"
   },
   "Jungle Fever#012": {
    "src": "If he has the audacity to *cough* say no... you will have to use brute force...",
@@ -103905,13 +103877,14 @@
   },
   "Jungle Fever#016": {
    "src": "[{~} Liquified Emeralds]? He is crazy! Liquified Emeralds cannot cure anyone from anything, except being poor!",
-   "dst": "[{~} 液体エメラルド]？正気じゃない！液体エメラルドで治るのは貧乏くらいだ！",
+   "dst": "{c1}[{~} 液体エメラルド]？正気じゃない！液体エメラルドで治るのは貧乏くらいだ！{/}",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "Stage 2",
    "speaker": "The Banker",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c1}[{~} Liquified Emeralds]? He is crazy! Liquified Emeralds cannot cure anyone from anything, except being poor!{/}"
   },
   "Jungle Fever#017": {
    "src": "I will not participate in this pathetic fraud attempt!",
@@ -104005,13 +103978,14 @@
   },
   "Jungle Fever#027": {
    "src": "You see, {p} has a very well guarded emerald vault named \"The Emerald Labyrinth\".",
-   "dst": "実はな、{p} には「エメラルドの迷宮」っていう厳重な金庫があるんだ。",
+   "dst": "{c:#FFFFFF}実はな、{c2}{p}{c:#FFFFFF} には「エメラルドの迷宮」っていう{c2}厳重な金庫{c:#FFFFFF}があるんだ。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Jungle Fever",
    "stage": "Stage 4",
    "speaker": "Worid",
-   "source": "wiki"
+   "source": "wiki",
+   "note": "{c:#FFFFFF}You see,{c2}{p} has a very well guarded emerald vault{c:#FFFFFF}named \"The Emerald Labyrinth\".{/}"
   },
   "Jungle Fever#028": {
    "src": "It is guarded with tons of well trained Guard Golem, who can easily kill any adventurer.",
@@ -104074,8 +104048,8 @@
    "source": "wiki"
   },
   "Jungle Fever#034": {
-   "src": "Talk to Worid at [{~}, {~}, -{~}].",
-   "dst": "[{~}, {~}, -{~}] で Worid と話す。",
+   "src": "Talk back to Worid at [{~}, {~}, -{~}]",
+   "dst": "[{~}, {~}, -{~}] にいる Worid に対して言い返す",
    "role": "desc",
    "kind": "objective",
    "quest": "Jungle Fever",
@@ -104132,6 +104106,36 @@
    "stage": "Stage 6",
    "speaker": "Worid",
    "source": "wiki"
+  },
+  "Jungle Fever#040": {
+   "src": "Speak to Worid inside {p}' Emerald Stash",
+   "dst": "{p}のエメラルド倉庫内で Worid に話しかける",
+   "role": "desc",
+   "kind": "objective",
+   "quest": "Jungle Fever",
+   "stage": "Stage 4",
+   "speaker": "Worid",
+   "source": "wiki"
+  },
+  "Jungle Fever#041": {
+   "src": "Hi! I'm glad to be able to speak to someone.",
+   "dst": "こんにちは！誰かと話せてうれしいよ。",
+   "role": "desc",
+   "kind": "dialogue",
+   "quest": "Jungle Fever",
+   "stage": "Stage 5",
+   "speaker": "Almuj Banker",
+   "source": "wiki"
+  },
+  "Jungle Fever#042": {
+   "src": "It appears Worid followed you here, he seems to be near the market..",
+   "dst": "Worid が追いかけてきたようだ。市場の近くにいるらしい……",
+   "role": "desc",
+   "kind": "Chat",
+   "quest": "Jungle Fever",
+   "stage": "Stage 6",
+   "speaker": "",
+   "source": "capture"
   },
   "King's Recruit#001": {
    "src": "{#}Cast your Arrow Bomb Spell by clicking  LEFT -  RIGHT -  RIGHT  while holding your Bow",
