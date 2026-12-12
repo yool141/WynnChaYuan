@@ -4,8 +4,8 @@
   "domain": "quest-dialogue",
   "itemNames": false,
   "lang": "ja_jp",
-  "count": 25321,
-  "translated": 25319,
+  "count": 25318,
+  "translated": 25316,
   "note": "任務對話。這個檔案是<b>產生物</b>——請改 quest/ 底下對應任務的檔案，再跑 tools/quest-bundle.py。直接改這裡下次會被蓋掉。"
  },
  "entries": {
@@ -98140,36 +98140,6 @@
   "Hollow Serenity#184": {
    "src": "It... doesn't feel right leaving everything as is. Perhaps you should give Garvan and Katarin a proper burial.",
    "dst": "このままにしておくのは……なんだか気が引ける。GarvanとKatarinに、きちんとした葬儀を執り行うべきかもしれない。",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Hollow Serenity",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
-  "Hollow Serenity#185": {
-   "src": "This carcass sure is bloody, but it doesn't appear to be anything special... Who even lived here?",
-   "dst": "この死体はたしかに血まみれだが、とくに変わったところはなさそうだ……ここには誰が住んでいたのだろう？",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Hollow Serenity",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
-  "Hollow Serenity#186": {
-   "src": "Looks like an odd ornament on the wall... with a hole in it?",
-   "dst": "壁に奇妙な飾りがあるようだ……穴が開いている？",
-   "role": "desc",
-   "kind": "dialogue",
-   "quest": "Hollow Serenity",
-   "stage": "",
-   "speaker": "",
-   "source": "captured"
-  },
-  "Hollow Serenity#187": {
-   "src": "And if that wasn't enough, it appears that we have a runaway.",
-   "dst": "さらに悪いことに、逃げ出した者が一人いるようです。",
    "role": "desc",
    "kind": "dialogue",
    "quest": "Hollow Serenity",
